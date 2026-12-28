@@ -527,18 +527,19 @@ body,
 	--material-sidepane: var(--zw-surface);
 	--material-toolbar: var(--zw-toolbar);
 }
-#zotero-pane #zotero-collections-pane {
+/* Additional Zotero 11 library views suffix IDs but keep the base classes. */
+:is(#zotero-pane, library-view) :is(#zotero-collections-pane, .zotero-collections-pane) {
 	background-color: transparent !important;
 	background-image: linear-gradient(to bottom, transparent 0 41.5px, var(--zw-surface) 41.5px) !important;
 }
-#zotero-pane #zotero-items-pane-container {
+:is(#zotero-pane, library-view) :is(#zotero-items-pane-container, .zotero-items-pane-container) {
 	background: transparent !important;
 }
-#zotero-pane #zotero-items-pane {
+:is(#zotero-pane, library-view) :is(#zotero-items-pane, .zotero-items-pane) {
 	background-color: var(--zw-center-surface) !important;
 	background-image: none !important;
 }
-#zotero-pane #zotero-item-pane,
+:is(#zotero-pane, library-view) :is(#zotero-item-pane, .zotero-item-pane),
 #zotero-context-pane-inner {
 	background-color: transparent !important;
 	background-image: linear-gradient(125deg, var(--zw-sheen), transparent 36%), linear-gradient(to bottom, var(--zw-toolbar) 0 41px, var(--color-panedivider, #dadada) 41px 41.5px, var(--zw-surface) 41.5px) !important;
@@ -677,49 +678,51 @@ body,
 #tabs-deck,
 #tabs-deck > browser,
 #tabs-deck > iframe,
+#tabs-deck > tab-content,
+library-view,
 #zotero-pane {
 	background-color: transparent !important;
 }
-#zotero-pane #zotero-trees,
-#zotero-pane #zotero-layout-switcher,
-#zotero-pane #zotero-collections-pane,
-#zotero-pane #zotero-collections-tree-container,
-#zotero-pane #zotero-tag-selector-container,
-#zotero-pane #zotero-items-pane-container,
-#zotero-pane #zotero-items-pane,
-#zotero-pane #zotero-items-tree,
-#zotero-pane #zotero-item-pane,
-#zotero-pane #zotero-item-pane-content,
-#zotero-pane .virtualized-table-container,
-#zotero-pane .virtualized-table,
-#zotero-pane .virtualized-table-header,
-#zotero-pane .virtualized-table-header .cell,
-#zotero-pane .virtualized-table .body,
-#zotero-pane .item-pane-content,
-#zotero-pane .zotero-view-item-main,
-#zotero-pane .item-details,
-#zotero-pane item-details {
+:is(#zotero-pane, library-view) :is(#zotero-trees, .zotero-trees),
+:is(#zotero-pane, library-view) :is(#zotero-layout-switcher, .zotero-layout-switcher),
+:is(#zotero-pane, library-view) :is(#zotero-collections-pane, .zotero-collections-pane),
+:is(#zotero-pane, library-view) :is(#zotero-collections-tree-container, .zotero-collections-tree-container),
+:is(#zotero-pane, library-view) :is(#zotero-tag-selector-container, .zotero-tag-selector-container),
+:is(#zotero-pane, library-view) :is(#zotero-items-pane-container, .zotero-items-pane-container),
+:is(#zotero-pane, library-view) :is(#zotero-items-pane, .zotero-items-pane),
+:is(#zotero-pane, library-view) :is(#zotero-items-tree, .zotero-items-tree),
+:is(#zotero-pane, library-view) :is(#zotero-item-pane, .zotero-item-pane),
+:is(#zotero-pane, library-view) :is(#zotero-item-pane-content, .zotero-item-pane-content),
+:is(#zotero-pane, library-view) .virtualized-table-container,
+:is(#zotero-pane, library-view) .virtualized-table,
+:is(#zotero-pane, library-view) .virtualized-table-header,
+:is(#zotero-pane, library-view) .virtualized-table-header .cell,
+:is(#zotero-pane, library-view) .virtualized-table .body,
+:is(#zotero-pane, library-view) .item-pane-content,
+:is(#zotero-pane, library-view) .zotero-view-item-main,
+:is(#zotero-pane, library-view) .item-details,
+:is(#zotero-pane, library-view) item-details {
 	background-color: transparent !important;
 	background-image: none !important;
 }
-#zotero-pane .virtualized-table .row:not(.selected):not(:hover),
-#zotero-pane .virtualized-table .row:not(.selected):not(:hover) .cell {
+:is(#zotero-pane, library-view) .virtualized-table .row:not(.selected):not(:hover),
+:is(#zotero-pane, library-view) .virtualized-table .row:not(.selected):not(:hover) .cell {
 	background-color: transparent !important;
 }
-#zotero-pane #zotero-item-pane {
+:is(#zotero-pane, library-view) :is(#zotero-item-pane, .zotero-item-pane) {
 	box-sizing: border-box;
 }
-#zotero-pane #zotero-item-pane-content {
+:is(#zotero-pane, library-view) :is(#zotero-item-pane-content, .zotero-item-pane-content) {
 	box-sizing: border-box;
 	padding-top: 41.5px;
 }
-#zotero-pane .zotero-toolbar {
+:is(#zotero-pane, library-view) .zotero-toolbar {
 	background-color: var(--zw-toolbar, rgba(249, 249, 249, .85)) !important;
 	background-image: linear-gradient(125deg, var(--zw-sheen, rgba(255, 255, 255, .08)), transparent 36%) !important;
 	backdrop-filter: blur(4px);
 }
 @media (prefers-color-scheme: dark) {
-	#zotero-pane .zotero-toolbar {
+	:is(#zotero-pane, library-view) .zotero-toolbar {
 		background-color: var(--zw-toolbar, rgba(39, 39, 39, .85)) !important;
 	}
 }

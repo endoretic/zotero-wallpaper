@@ -1,8 +1,8 @@
 {
   "manifest_version": 2,
   "name": "Zotero Wallpaper",
-  "version": "0.3.0",
-  "description": "Wallpaper & UI optimization for Zotero 10",
+  "version": "0.3.1",
+  "description": "Wallpaper & UI optimization for Zotero 10 and 11",
   "author": "EndoReticulum",
   "homepage_url": "https://github.com/endoretic/zotero-wallpaper",
   "icons": {
@@ -14,7 +14,7 @@
       "id": "zotero-wallpaper@endoretic.github.io",
       "update_url": "https://github.com/endoretic/zotero-wallpaper/releases/latest/download/updates.json",
       "strict_min_version": "10.0",
-      "strict_max_version": "10.0.*"
+      "strict_max_version": "11.*"
     }
   }
 }

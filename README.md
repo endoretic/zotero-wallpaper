@@ -1,6 +1,6 @@
 # Zotero Wallpaper
 
-Wallpaper & UI optimization for Zotero 10.
+Wallpaper & UI optimization for Zotero 10 and 11.
 
 <p align="center">
   <img src="docs/images/light.png" alt="Light mode" width="49%">
